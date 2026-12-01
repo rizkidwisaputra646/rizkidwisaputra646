@@ -57,16 +57,13 @@ I'm an Informatics student at Universitas Teknokrat Indonesia interested in soft
 
 ## GitHub Overview
 
+## Development Activity
+
 <div align="center">
   <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=rizkidwisaputra646&show_icons=true&hide_border=true&bg_color=0D1117&title_color=34D399&icon_color=34D399&text_color=C9D1D9&rank_icon=github"
-    alt="GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkidwisaputra646&layout=compact&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=C9D1D9"
-    alt="Most used programming languages"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=rizkidwisaputra646&bg_color=0d1117&color=34d399&line=34d399&point=ffffff&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
   />
 </div>
 
