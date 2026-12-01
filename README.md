@@ -55,18 +55,6 @@ I'm an Informatics student at Universitas Teknokrat Indonesia interested in soft
 | **Kalorin** | Mobile application for tracking food intake, calories, and nutrition. |
 | **BREATHE** | Environmental application for monitoring air quality and visualizing pollution data. |
 
-## GitHub Overview
-
-## Development Activity
-
-<div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=rizkidwisaputra646&bg_color=0d1117&color=34d399&line=34d399&point=ffffff&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Activity"
-  />
-</div>
-
 ---
 
 <div align="center">
